@@ -10,6 +10,9 @@
 - 데모 UI: [`popularity_mixer.html`](popularity_mixer.html). 곡을 검색해 실제 인기도와 예측을 비교하거나, 페이더로 특성을 바꿔 볼 수 있습니다.
 - 발표 자료: [`발표자료/5번 인기도 예측 발표.pptx`](발표자료/)
 
+<p align="center"><img src="docs/ui_screenshot.png" width="85%" alt="popularity_mixer 화면"></p>
+<p align="center">test 곡 "I Like It" (Cardi B): 실제 인기도 89, 예측 34.3. 인기곡을 낮게 예측하는 실패 사례이자, 순위로는 상위 6%에 놓는 예. 2026-12-20, UI를 헤드리스 Chrome으로 열어 촬영</p>
+
 ## 2. 무엇을 만들었나
 
 **한 것**
